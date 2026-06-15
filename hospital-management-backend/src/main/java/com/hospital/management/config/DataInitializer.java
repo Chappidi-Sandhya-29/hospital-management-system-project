@@ -242,6 +242,7 @@ public class DataInitializer implements CommandLineRunner {
         apt.setReason(reason);
         apt.setStatus(status);
         apt.setNotes("Sample appointment");
+        apt.setCreatedBy(doctor);
         appointmentRepository.save(apt);
     }
 

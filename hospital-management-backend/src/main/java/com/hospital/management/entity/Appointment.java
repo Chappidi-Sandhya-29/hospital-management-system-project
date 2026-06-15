@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
  */
 @Entity
 @Table(name = "appointments", indexes = {
-    @Index(name = "idx_patient", columnList = "patient_id"),
+    @Index(name = "idx_apt_patient", columnList = "patient_id"),
     @Index(name = "idx_doctor", columnList = "doctor_id"),
     @Index(name = "idx_date", columnList = "appointment_date"),
     @Index(name = "idx_status", columnList = "status")

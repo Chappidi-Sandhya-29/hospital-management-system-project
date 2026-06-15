@@ -17,7 +17,7 @@ import java.time.LocalDateTime;
 @Entity
 @Table(name = "bills", indexes = {
     @Index(name = "idx_bill_number", columnList = "bill_number"),
-    @Index(name = "idx_patient", columnList = "patient_id"),
+    @Index(name = "idx_bill_patient", columnList = "patient_id"),
     @Index(name = "idx_payment_status", columnList = "payment_status")
 })
 @EntityListeners(AuditingEntityListener.class)

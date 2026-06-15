@@ -30,7 +30,7 @@ if (-not (Test-Path "$MavenHome\bin\mvn.cmd")) {
 
 # 2. Compile Backend
 Write-Host "`nCompiling Backend Project (this may take 1-2 minutes)..." -ForegroundColor Yellow
-$env:JAVA_HOME = "C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot"
+$env:JAVA_HOME = "C:\Program Files\java\jdk-17.0.12"
 $env:PATH = "$MavenHome\bin;$env:JAVA_HOME\bin;$env:PATH"
 Set-Location $ProjectDir
 

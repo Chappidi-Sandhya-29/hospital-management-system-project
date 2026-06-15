@@ -49,13 +49,13 @@ public interface AppointmentRepository extends JpaRepository<Appointment, Long> 
     /**
      * Find today's appointments
      */
-    @Query("SELECT a FROM Appointment a WHERE DATE(a.appointmentDate) = CURRENT_DATE")
+    @Query("SELECT a FROM Appointment a WHERE CAST(a.appointmentDate AS date) = current_date")
     List<Appointment> findTodaysAppointments();
 
     /**
      * Find today's appointments by doctor
      */
-    @Query("SELECT a FROM Appointment a WHERE a.doctor.id = :doctorId AND DATE(a.appointmentDate) = CURRENT_DATE")
+    @Query("SELECT a FROM Appointment a WHERE a.doctor.id = :doctorId AND CAST(a.appointmentDate AS date) = current_date")
     List<Appointment> findTodaysAppointmentsByDoctor(@Param("doctorId") Long doctorId);
 
     /**
@@ -66,7 +66,7 @@ public interface AppointmentRepository extends JpaRepository<Appointment, Long> 
     /**
      * Count today's appointments
      */
-    @Query("SELECT COUNT(a) FROM Appointment a WHERE DATE(a.appointmentDate) = CURRENT_DATE")
+    @Query("SELECT COUNT(a) FROM Appointment a WHERE CAST(a.appointmentDate AS date) = current_date")
     long countTodaysAppointments();
 
     /**

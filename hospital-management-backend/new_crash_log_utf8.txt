@@ -1,0 +1,744 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.hospital:hospital-management >------------------
+[INFO] Building Hospital Management System 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.1:run (default-cli) > test-compile @ hospital-management >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ hospital-management ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ hospital-management ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ hospital-management ---
+[INFO] skip non existing resourceDirectory C:\project\HospitalManagmentSystem (1)\HospitalManagmentSystem\hospital-management-backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ hospital-management ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.1:run (default-cli) < test-compile @ hospital-management <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.1:run (default-cli) @ hospital-management ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.1)
+
+2026-04-04T11:53:38.332+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] c.h.m.HospitalManagementApplication      : Starting HospitalManagementApplication using Java 17.0.12 with PID 12704 (C:\project\HospitalManagmentSystem (1)\HospitalManagmentSystem\hospital-management-backend\target\classes started by Sandh in C:\project\HospitalManagmentSystem (1)\HospitalManagmentSystem\hospital-management-backend)
+2026-04-04T11:53:38.334+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] c.h.m.HospitalManagementApplication      : Running with Spring Boot v3.2.1, Spring v6.1.2
+2026-04-04T11:53:38.338+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] c.h.m.HospitalManagementApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-04-04T11:53:38.391+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-04T11:53:38.391+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-04T11:53:39.104+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-04T11:53:39.207+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 88 ms. Found 5 JPA repository interfaces.
+2026-04-04T11:53:39.807+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-04T11:53:39.826+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-04T11:53:39.827+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.17]
+2026-04-04T11:53:39.888+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-04-04T11:53:39.891+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1497 ms
+2026-04-04T11:53:39.929+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-04T11:53:40.102+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:hospital_management user=SA
+2026-04-04T11:53:40.102+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-04T11:53:40.113+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:hospital_management'
+2026-04-04T11:53:40.191+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-04T11:53:40.224+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-04-04T11:53:40.246+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-04T11:53:40.456+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-04T11:53:40.492+05:30  WARN 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-04T11:53:41.603+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-04T11:53:41.660+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create table appointments (
+        id bigint generated by default as identity,
+        appointment_date timestamp(6) not null,
+        created_at timestamp(6) not null,
+        notes TEXT,
+        reason TEXT,
+        status varchar(20) not null check (status in ('SCHEDULED','COMPLETED','CANCELLED')),
+        updated_at timestamp(6),
+        created_by bigint not null,
+        doctor_id bigint not null,
+        patient_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table appointments (
+        id bigint generated by default as identity,
+        appointment_date timestamp(6) not null,
+        created_at timestamp(6) not null,
+        notes TEXT,
+        reason TEXT,
+        status varchar(20) not null check (status in ('SCHEDULED','COMPLETED','CANCELLED')),
+        updated_at timestamp(6),
+        created_by bigint not null,
+        doctor_id bigint not null,
+        patient_id bigint not null,
+        primary key (id)
+    )
+2026-04-04T11:53:41.674+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create table bills (
+        id bigint generated by default as identity,
+        bill_date timestamp(6) not null,
+        bill_number varchar(20) not null,
+        created_at timestamp(6) not null,
+        items JSON,
+        outstanding_amount numeric(10,2) not null,
+        paid_amount numeric(10,2),
+        payment_date timestamp(6),
+        payment_status varchar(20) not null check (payment_status in ('PAID','PENDING','PARTIAL')),
+        total_amount numeric(10,2) not null,
+        updated_at timestamp(6),
+        appointment_id bigint,
+        created_by bigint not null,
+        patient_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table bills (
+        id bigint generated by default as identity,
+        bill_date timestamp(6) not null,
+        bill_number varchar(20) not null,
+        created_at timestamp(6) not null,
+        items JSON,
+        outstanding_amount numeric(10,2) not null,
+        paid_amount numeric(10,2),
+        payment_date timestamp(6),
+        payment_status varchar(20) not null check (payment_status in ('PAID','PENDING','PARTIAL')),
+        total_amount numeric(10,2) not null,
+        updated_at timestamp(6),
+        appointment_id bigint,
+        created_by bigint not null,
+        patient_id bigint not null,
+        primary key (id)
+    )
+2026-04-04T11:53:41.674+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create table medical_records (
+        id bigint generated by default as identity,
+        created_at timestamp(6) not null,
+        diagnosis TEXT not null,
+        lab_results TEXT,
+        prescription TEXT,
+        treatment_notes TEXT,
+        updated_at timestamp(6),
+        visit_date timestamp(6) not null,
+        appointment_id bigint,
+        doctor_id bigint not null,
+        patient_id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table medical_records (
+        id bigint generated by default as identity,
+        created_at timestamp(6) not null,
+        diagnosis TEXT not null,
+        lab_results TEXT,
+        prescription TEXT,
+        treatment_notes TEXT,
+        updated_at timestamp(6),
+        visit_date timestamp(6) not null,
+        appointment_id bigint,
+        doctor_id bigint not null,
+        patient_id bigint not null,
+        primary key (id)
+    )
+2026-04-04T11:53:41.677+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create table patients (
+        id bigint generated by default as identity,
+        address TEXT,
+        allergies TEXT,
+        blood_group varchar(5),
+        created_at timestamp(6) not null,
+        date_of_birth date not null,
+        email varchar(100),
+        emergency_contact varchar(100),
+        emergency_phone varchar(20),
+        first_name varchar(50) not null,
+        gender varchar(10) not null check (gender in ('MALE','FEMALE','OTHER')),
+        last_name varchar(50) not null,
+        medical_history TEXT,
+        patient_id varchar(20) not null,
+        phone varchar(20) not null,
+        updated_at timestamp(6),
+        primary key (id)
+    )
+Hibernate: 
+    create table patients (
+        id bigint generated by default as identity,
+        address TEXT,
+        allergies TEXT,
+        blood_group varchar(5),
+        created_at timestamp(6) not null,
+        date_of_birth date not null,
+        email varchar(100),
+        emergency_contact varchar(100),
+        emergency_phone varchar(20),
+        first_name varchar(50) not null,
+        gender varchar(10) not null check (gender in ('MALE','FEMALE','OTHER')),
+        last_name varchar(50) not null,
+        medical_history TEXT,
+        patient_id varchar(20) not null,
+        phone varchar(20) not null,
+        updated_at timestamp(6),
+        primary key (id)
+    )
+2026-04-04T11:53:41.678+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create table users (
+        id bigint generated by default as identity,
+        active boolean not null,
+        created_at timestamp(6) not null,
+        email varchar(100) not null,
+        full_name varchar(100) not null,
+        password varchar(255) not null,
+        phone varchar(20),
+        role varchar(20) not null check (role in ('ADMIN','DOCTOR','NURSE','BILLING')),
+        updated_at timestamp(6),
+        username varchar(50) not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table users (
+        id bigint generated by default as identity,
+        active boolean not null,
+        created_at timestamp(6) not null,
+        email varchar(100) not null,
+        full_name varchar(100) not null,
+        password varchar(255) not null,
+        phone varchar(20),
+        role varchar(20) not null check (role in ('ADMIN','DOCTOR','NURSE','BILLING')),
+        updated_at timestamp(6),
+        username varchar(50) not null,
+        primary key (id)
+    )
+2026-04-04T11:53:41.681+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_apt_patient 
+       on appointments (patient_id)
+Hibernate: 
+    create index idx_apt_patient 
+       on appointments (patient_id)
+2026-04-04T11:53:41.682+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_doctor 
+       on appointments (doctor_id)
+Hibernate: 
+    create index idx_doctor 
+       on appointments (doctor_id)
+2026-04-04T11:53:41.683+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_date 
+       on appointments (appointment_date)
+Hibernate: 
+    create index idx_date 
+       on appointments (appointment_date)
+2026-04-04T11:53:41.683+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_status 
+       on appointments (status)
+Hibernate: 
+    create index idx_status 
+       on appointments (status)
+2026-04-04T11:53:41.683+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_bill_number 
+       on bills (bill_number)
+Hibernate: 
+    create index idx_bill_number 
+       on bills (bill_number)
+2026-04-04T11:53:41.686+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_bill_patient 
+       on bills (patient_id)
+Hibernate: 
+    create index idx_bill_patient 
+       on bills (patient_id)
+2026-04-04T11:53:41.686+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_payment_status 
+       on bills (payment_status)
+Hibernate: 
+    create index idx_payment_status 
+       on bills (payment_status)
+2026-04-04T11:53:41.686+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists bills 
+       drop constraint if exists UK_7959pofuil5cipraog67b4j29
+Hibernate: 
+    alter table if exists bills 
+       drop constraint if exists UK_7959pofuil5cipraog67b4j29
+2026-04-04T11:53:41.686+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists bills 
+       add constraint UK_7959pofuil5cipraog67b4j29 unique (bill_number)
+Hibernate: 
+    alter table if exists bills 
+       add constraint UK_7959pofuil5cipraog67b4j29 unique (bill_number)
+2026-04-04T11:53:41.686+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_mr_patient 
+       on medical_records (patient_id)
+Hibernate: 
+    create index idx_mr_patient 
+       on medical_records (patient_id)
+2026-04-04T11:53:41.691+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_appointment 
+       on medical_records (appointment_id)
+Hibernate: 
+    create index idx_appointment 
+       on medical_records (appointment_id)
+2026-04-04T11:53:41.691+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_visit_date 
+       on medical_records (visit_date)
+Hibernate: 
+    create index idx_visit_date 
+       on medical_records (visit_date)
+2026-04-04T11:53:41.693+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_patient_id 
+       on patients (patient_id)
+Hibernate: 
+    create index idx_patient_id 
+       on patients (patient_id)
+2026-04-04T11:53:41.694+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_phone 
+       on patients (phone)
+Hibernate: 
+    create index idx_phone 
+       on patients (phone)
+2026-04-04T11:53:41.694+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists patients 
+       drop constraint if exists UK_427e3ubwhw8n7a4id3mmrmjgj
+Hibernate: 
+    alter table if exists patients 
+       drop constraint if exists UK_427e3ubwhw8n7a4id3mmrmjgj
+2026-04-04T11:53:41.694+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists patients 
+       add constraint UK_427e3ubwhw8n7a4id3mmrmjgj unique (patient_id)
+Hibernate: 
+    alter table if exists patients 
+       add constraint UK_427e3ubwhw8n7a4id3mmrmjgj unique (patient_id)
+2026-04-04T11:53:41.694+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_username 
+       on users (username)
+Hibernate: 
+    create index idx_username 
+       on users (username)
+2026-04-04T11:53:41.694+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    create index idx_role 
+       on users (role)
+Hibernate: 
+    create index idx_role 
+       on users (role)
+2026-04-04T11:53:41.694+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists users 
+       drop constraint if exists UK_6dotkott2kjsp8vw4d0m25fb7
+Hibernate: 
+    alter table if exists users 
+       drop constraint if exists UK_6dotkott2kjsp8vw4d0m25fb7
+2026-04-04T11:53:41.694+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists users 
+       add constraint UK_6dotkott2kjsp8vw4d0m25fb7 unique (email)
+Hibernate: 
+    alter table if exists users 
+       add constraint UK_6dotkott2kjsp8vw4d0m25fb7 unique (email)
+2026-04-04T11:53:41.694+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists users 
+       drop constraint if exists UK_r43af9ap4edm43mmtq01oddj6
+Hibernate: 
+    alter table if exists users 
+       drop constraint if exists UK_r43af9ap4edm43mmtq01oddj6
+2026-04-04T11:53:41.694+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists users 
+       add constraint UK_r43af9ap4edm43mmtq01oddj6 unique (username)
+Hibernate: 
+    alter table if exists users 
+       add constraint UK_r43af9ap4edm43mmtq01oddj6 unique (username)
+2026-04-04T11:53:41.694+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists appointments 
+       add constraint FKawwine5golv8dq2ltn2ih1kpj 
+       foreign key (created_by) 
+       references users
+Hibernate: 
+    alter table if exists appointments 
+       add constraint FKawwine5golv8dq2ltn2ih1kpj 
+       foreign key (created_by) 
+       references users
+2026-04-04T11:53:41.704+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists appointments 
+       add constraint FK6u6s6egu60m2cbdjno44jbipa 
+       foreign key (doctor_id) 
+       references users
+Hibernate: 
+    alter table if exists appointments 
+       add constraint FK6u6s6egu60m2cbdjno44jbipa 
+       foreign key (doctor_id) 
+       references users
+2026-04-04T11:53:41.704+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists appointments 
+       add constraint FK8exap5wmg8kmb1g1rx3by21yt 
+       foreign key (patient_id) 
+       references patients
+Hibernate: 
+    alter table if exists appointments 
+       add constraint FK8exap5wmg8kmb1g1rx3by21yt 
+       foreign key (patient_id) 
+       references patients
+2026-04-04T11:53:41.707+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists bills 
+       add constraint FK78l7nfsfixemlb0cjarum9fdt 
+       foreign key (appointment_id) 
+       references appointments
+Hibernate: 
+    alter table if exists bills 
+       add constraint FK78l7nfsfixemlb0cjarum9fdt 
+       foreign key (appointment_id) 
+       references appointments
+2026-04-04T11:53:41.707+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists bills 
+       add constraint FKy1a54ui2dn4jbg16u5xhypg2 
+       foreign key (created_by) 
+       references users
+Hibernate: 
+    alter table if exists bills 
+       add constraint FKy1a54ui2dn4jbg16u5xhypg2 
+       foreign key (created_by) 
+       references users
+2026-04-04T11:53:41.707+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists bills 
+       add constraint FKiklkhnj1odoll0m9otela7gb9 
+       foreign key (patient_id) 
+       references patients
+Hibernate: 
+    alter table if exists bills 
+       add constraint FKiklkhnj1odoll0m9otela7gb9 
+       foreign key (patient_id) 
+       references patients
+2026-04-04T11:53:41.707+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists medical_records 
+       add constraint FKifeec8p5v06rt258odelw8s7j 
+       foreign key (appointment_id) 
+       references appointments
+Hibernate: 
+    alter table if exists medical_records 
+       add constraint FKifeec8p5v06rt258odelw8s7j 
+       foreign key (appointment_id) 
+       references appointments
+2026-04-04T11:53:41.713+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists medical_records 
+       add constraint FKkew56covm00kqia866qlo6n4 
+       foreign key (doctor_id) 
+       references users
+Hibernate: 
+    alter table if exists medical_records 
+       add constraint FKkew56covm00kqia866qlo6n4 
+       foreign key (doctor_id) 
+       references users
+2026-04-04T11:53:41.713+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    alter table if exists medical_records 
+       add constraint FKrav12h9aiw7pegjt62p8owwn3 
+       foreign key (patient_id) 
+       references patients
+Hibernate: 
+    alter table if exists medical_records 
+       add constraint FKrav12h9aiw7pegjt62p8owwn3 
+       foreign key (patient_id) 
+       references patients
+2026-04-04T11:53:41.713+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-04T11:53:42.212+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] c.h.m.security.JwtAuthenticationFilter   : Filter 'jwtAuthenticationFilter' configured for use
+2026-04-04T11:53:42.306+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-04T11:53:43.802+05:30  WARN 12704 --- [Hospital Management System] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-04T11:53:44.201+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3335d5de, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4f9a1608, org.springframework.security.web.context.SecurityContextHolderFilter@62423197, org.springframework.security.web.header.HeaderWriterFilter@93fad46, org.springframework.web.filter.CorsFilter@5b73cc8c, org.springframework.security.web.authentication.logout.LogoutFilter@60895adb, com.hospital.management.security.JwtAuthenticationFilter@31b37275, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@796d3b06, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3a88d6bd, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@55b33b68, org.springframework.security.web.session.SessionManagementFilter@29a95e2d, org.springframework.security.web.access.ExceptionTranslationFilter@693c5654, org.springframework.security.web.access.intercept.AuthorizationFilter@6de23636]
+2026-04-04T11:53:44.503+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-04-04T11:53:44.549+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2026-04-04T11:53:44.557+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] c.h.m.HospitalManagementApplication      : Started HospitalManagementApplication in 6.558 seconds (process running for 6.94)
+2026-04-04T11:53:44.653+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        users u1_0
+Hibernate: 
+    select
+        count(*) 
+    from
+        users u1_0
+? Initializing database with seed data...
+2026-04-04T11:53:44.864+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (active, created_at, email, full_name, password, phone, role, updated_at, username, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        users
+        (active, created_at, email, full_name, password, phone, role, updated_at, username, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+  ? Created admin user
+2026-04-04T11:53:45.035+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (active, created_at, email, full_name, password, phone, role, updated_at, username, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        users
+        (active, created_at, email, full_name, password, phone, role, updated_at, username, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+  ? Created doctor user
+2026-04-04T11:53:45.163+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (active, created_at, email, full_name, password, phone, role, updated_at, username, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        users
+        (active, created_at, email, full_name, password, phone, role, updated_at, username, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+  ? Created nurse user
+2026-04-04T11:53:45.293+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        users
+        (active, created_at, email, full_name, password, phone, role, updated_at, username, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        users
+        (active, created_at, email, full_name, password, phone, role, updated_at, username, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+  ? Created billing user
+2026-04-04T11:53:45.300+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        patients
+        (address, allergies, blood_group, created_at, date_of_birth, email, emergency_contact, emergency_phone, first_name, gender, last_name, medical_history, patient_id, phone, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        patients
+        (address, allergies, blood_group, created_at, date_of_birth, email, emergency_contact, emergency_phone, first_name, gender, last_name, medical_history, patient_id, phone, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+2026-04-04T11:53:45.303+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        patients
+        (address, allergies, blood_group, created_at, date_of_birth, email, emergency_contact, emergency_phone, first_name, gender, last_name, medical_history, patient_id, phone, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        patients
+        (address, allergies, blood_group, created_at, date_of_birth, email, emergency_contact, emergency_phone, first_name, gender, last_name, medical_history, patient_id, phone, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+2026-04-04T11:53:45.307+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        patients
+        (address, allergies, blood_group, created_at, date_of_birth, email, emergency_contact, emergency_phone, first_name, gender, last_name, medical_history, patient_id, phone, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        patients
+        (address, allergies, blood_group, created_at, date_of_birth, email, emergency_contact, emergency_phone, first_name, gender, last_name, medical_history, patient_id, phone, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+2026-04-04T11:53:45.310+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        patients
+        (address, allergies, blood_group, created_at, date_of_birth, email, emergency_contact, emergency_phone, first_name, gender, last_name, medical_history, patient_id, phone, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        patients
+        (address, allergies, blood_group, created_at, date_of_birth, email, emergency_contact, emergency_phone, first_name, gender, last_name, medical_history, patient_id, phone, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+2026-04-04T11:53:45.314+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        patients
+        (address, allergies, blood_group, created_at, date_of_birth, email, emergency_contact, emergency_phone, first_name, gender, last_name, medical_history, patient_id, phone, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        patients
+        (address, allergies, blood_group, created_at, date_of_birth, email, emergency_contact, emergency_phone, first_name, gender, last_name, medical_history, patient_id, phone, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+  ? Created 5 sample patients
+2026-04-04T11:53:45.317+05:30 DEBUG 12704 --- [Hospital Management System] [  restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        appointments
+        (appointment_date, created_at, created_by, doctor_id, notes, patient_id, reason, status, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        appointments
+        (appointment_date, created_at, created_by, doctor_id, notes, patient_id, reason, status, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+2026-04-04T11:53:45.327+05:30  WARN 12704 --- [Hospital Management System] [  restartedMain] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23502, SQLState: 23502
+2026-04-04T11:53:45.327+05:30 ERROR 12704 --- [Hospital Management System] [  restartedMain] o.h.engine.jdbc.spi.SqlExceptionHelper   : NULL not allowed for column "CREATED_BY"; SQL statement:
+insert into appointments (appointment_date,created_at,created_by,doctor_id,notes,patient_id,reason,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,default) [23502-224]
+2026-04-04T11:53:45.339+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-04T11:53:45.363+05:30 ERROR 12704 --- [Hospital Management System] [  restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.dao.DataIntegrityViolationException: could not execute statement [NULL not allowed for column "CREATED_BY"; SQL statement:
+insert into appointments (appointment_date,created_at,created_by,doctor_id,notes,patient_id,reason,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,default) [23502-224]] [insert into appointments (appointment_date,created_at,created_by,doctor_id,notes,patient_id,reason,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,default)]; SQL [insert into appointments (appointment_date,created_at,created_by,doctor_id,notes,patient_id,reason,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,default)]; constraint [null]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:290) ~[spring-orm-6.1.2.jar:6.1.2]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241) ~[spring-orm-6.1.2.jar:6.1.2]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:550) ~[spring-orm-6.1.2.jar:6.1.2]
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61) ~[spring-tx-6.1.2.jar:6.1.2]
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:335) ~[spring-tx-6.1.2.jar:6.1.2]
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:152) ~[spring-tx-6.1.2.jar:6.1.2]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.2.jar:6.1.2]
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:164) ~[spring-data-jpa-3.2.1.jar:3.2.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.2.jar:6.1.2]
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97) ~[spring-aop-6.1.2.jar:6.1.2]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.2.jar:6.1.2]
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:249) ~[spring-aop-6.1.2.jar:6.1.2]
+	at jdk.proxy4/jdk.proxy4.$Proxy143.save(Unknown Source) ~[na:na]
+	at com.hospital.management.config.DataInitializer.createAppointment(DataInitializer.java:245) ~[classes/:na]
+	at com.hospital.management.config.DataInitializer.createSampleAppointments(DataInitializer.java:223) ~[classes/:na]
+	at com.hospital.management.config.DataInitializer.run(DataInitializer.java:57) ~[classes/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:798) ~[spring-boot-3.2.1.jar:3.2.1]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:83) ~[spring-core-6.1.2.jar:6.1.2]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.1.2.jar:6.1.2]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:88) ~[spring-core-6.1.2.jar:6.1.2]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:806) ~[spring-boot-3.2.1.jar:3.2.1]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:797) ~[spring-boot-3.2.1.jar:3.2.1]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:782) ~[spring-boot-3.2.1.jar:3.2.1]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:782) ~[spring-boot-3.2.1.jar:3.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:341) ~[spring-boot-3.2.1.jar:3.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1358) ~[spring-boot-3.2.1.jar:3.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1347) ~[spring-boot-3.2.1.jar:3.2.1]
+	at com.hospital.management.HospitalManagementApplication.main(HospitalManagementApplication.java:18) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.2.1.jar:3.2.1]
+Caused by: org.hibernate.exception.ConstraintViolationException: could not execute statement [NULL not allowed for column "CREATED_BY"; SQL statement:
+insert into appointments (appointment_date,created_at,created_by,doctor_id,notes,patient_id,reason,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,default) [23502-224]] [insert into appointments (appointment_date,created_at,created_by,doctor_id,notes,patient_id,reason,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,default)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:62) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.id.insert.GetGeneratedKeysDelegate.performInsert(GetGeneratedKeysDelegate.java:107) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorPostInsertSingleTable.execute(MutationExecutorPostInsertSingleTable.java:100) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.doStaticInserts(InsertCoordinator.java:175) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.coordinateInsert(InsertCoordinator.java:113) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.persister.entity.AbstractEntityPersister.insert(AbstractEntityPersister.java:2868) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:81) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:670) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:291) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:272) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:322) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:386) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:300) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:219) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:134) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:175) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:93) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:77) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:54) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:774) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:758) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler.invoke(SharedEntityManagerCreator.java:319) ~[spring-orm-6.1.2.jar:6.1.2]
+	at jdk.proxy4/jdk.proxy4.$Proxy136.persist(Unknown Source) ~[na:na]
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.save(SimpleJpaRepository.java:618) ~[spring-data-jpa-3.2.1.jar:3.2.1]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:352) ~[spring-aop-6.1.2.jar:6.1.2]
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:277) ~[spring-data-commons-3.2.1.jar:3.2.1]
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170) ~[spring-data-commons-3.2.1.jar:3.2.1]
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158) ~[spring-data-commons-3.2.1.jar:3.2.1]
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:516) ~[spring-data-commons-3.2.1.jar:3.2.1]
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:285) ~[spring-data-commons-3.2.1.jar:3.2.1]
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:628) ~[spring-data-commons-3.2.1.jar:3.2.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.2.jar:6.1.2]
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:168) ~[spring-data-commons-3.2.1.jar:3.2.1]
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:143) ~[spring-data-commons-3.2.1.jar:3.2.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.2.jar:6.1.2]
+	at org.springframework.data.projection.DefaultMethodInvokingMethodInterceptor.invoke(DefaultMethodInvokingMethodInterceptor.java:70) ~[spring-data-commons-3.2.1.jar:3.2.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.2.jar:6.1.2]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.1.2.jar:6.1.2]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385) ~[spring-tx-6.1.2.jar:6.1.2]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.1.2.jar:6.1.2]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.2.jar:6.1.2]
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137) ~[spring-tx-6.1.2.jar:6.1.2]
+	... 35 common frames omitted
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: NULL not allowed for column "CREATED_BY"; SQL statement:
+insert into appointments (appointment_date,created_at,created_by,doctor_id,notes,patient_id,reason,status,updated_at,id) values (?,?,?,?,?,?,?,?,?,default) [23502-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.message.DbException.get(DbException.java:223) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.message.DbException.get(DbException.java:199) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.table.Column.validateConvertUpdateSequence(Column.java:365) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.table.Table.convertInsertRow(Table.java:936) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.command.dml.Insert.insertRows(Insert.java:167) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.command.dml.Insert.update(Insert.java:135) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.command.CommandContainer.executeUpdateWithGeneratedKeys(CommandContainer.java:242) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.command.CommandContainer.update(CommandContainer.java:163) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.command.Command.executeUpdate(Command.java:256) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216) ~[h2-2.2.224.jar:2.2.224]
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174) ~[h2-2.2.224.jar:2.2.224]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java) ~[HikariCP-5.0.1.jar:na]
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194) ~[hibernate-core-6.4.1.Final.jar:6.4.1.Final]
+	... 85 common frames omitted
+
+2026-04-04T11:53:45.399+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-04T11:53:45.406+05:30  WARN 12704 --- [Hospital Management System] [  restartedMain] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2026-04-04T11:53:45.406+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-04T11:53:45.408+05:30  INFO 12704 --- [Hospital Management System] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.618 s
+[INFO] Finished at: 2026-04-04T11:53:45+05:30
+[INFO] ------------------------------------------------------------------------

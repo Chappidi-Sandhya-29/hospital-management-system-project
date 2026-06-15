@@ -1,0 +1,71 @@
+﻿mysqld.exe : 
+2026-04-04T06:16:23.670138Z 
+0 [System] [MY-015015] 
+[Server] MySQL Server - 
+start.
+At line:1 char:1
++ & "C:\Program 
+Files\MySQL\MySQL Server 
+9.6\bin\mysqld.exe" 
+--console  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (2026-04  
+  -04T06:1...Server - star   
+ t.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+2026-04-04T06:16:23.912641Z 
+0 [System] [MY-010116] 
+[Server] C:\Program 
+Files\MySQL\MySQL Server 
+9.6\bin\mysqld.exe (mysqld 
+9.6.0) starting as process 
+24948
+2026-04-04T06:16:23.912660Z 
+0 [System] [MY-015590] 
+[Server] MySQL Server has 
+access to 12 logical CPUs.
+2026-04-04T06:16:23.912675Z 
+0 [System] [MY-015590] 
+[Server] MySQL Server has 
+access to 16849293312 bytes 
+of physical memory.
+2026-04-04T06:16:23.916754Z 
+0 [Warning] [MY-010091] 
+[Server] Can't create test 
+file C:\Program 
+Files\MySQL\MySQL Server 9.6\
+data\mysqld_tmp_file_case_ins
+ensitive_test.lower-test
+2026-04-04T06:16:23.916825Z 
+0 [Warning] [MY-010091] 
+[Server] Can't create test 
+file C:\Program 
+Files\MySQL\MySQL Server 9.6\
+data\mysqld_tmp_file_case_ins
+ensitive_test.lower-test
+2026-04-04T06:16:23.917076Z 
+0 [ERROR] [MY-013276] 
+[Server] Failed to set 
+datadir to 'C:\Program 
+Files\MySQL\MySQL Server 
+9.6\data\' (OS errno: 2 - No 
+such file or directory)
+2026-04-04T06:16:23.917163Z 
+0 [ERROR] [MY-010119] 
+[Server] Aborting
+2026-04-04T06:16:23.918000Z 
+0 [System] [MY-010910] 
+[Server] C:\Program 
+Files\MySQL\MySQL Server 
+9.6\bin\mysqld.exe: Shutdown 
+complete (mysqld 9.6.0)  
+MySQL Community Server - GPL.
+2026-04-04T06:16:23.918006Z 
+0 [System] [MY-015016] 
+[Server] MySQL Server - end.
